@@ -1,4 +1,15 @@
+body {
+  font-size: 16px;
+}
+
 p {
-  color: purple;
-  font-size: 64px;
+  color: red;
+}
+
+.gray {
+  color: gray;
+}
+
+#second {
+  font-style: italic;
 }
